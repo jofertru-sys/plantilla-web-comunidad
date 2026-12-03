@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | Estudio Digital</title>
+    <meta name="description" content="Insights, automatización, inteligencia artificial y tecnología aplicada a negocios reales.">
+    
+    <script src="../js/tailwindcss-browser.js"></script>
+    <link rel="stylesheet" href="../css/tokens.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/navbar.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/blog.css">
+</head>
+<body class="bg-void-black text-white antialiased">
+    <header>
+        <div id="navbar-container"></div>
+    </header>
+    <main class="relative z-10 py-0">
+        <section class="blog-hero-editorial">
+            <div class="blog-hero-editorial-inner">
+                <p class="blog-hero-editorial-kicker">Blog Estudio Digital</p>
+                <h1 class="blog-hero-editorial-title">Ideas para automatizar <span class="blog-hero-accent">sin perder el control</span></h1>
+                <p class="blog-hero-editorial-subtitle">Guías, criterios y notas de campo sobre IA, automatización y operaciones para PyMEs reales.</p>
+            </div>
+        </section>
+
+        <nav class="blog-editorial-nav" aria-label="Temas editoriales">
+            <div class="blog-editorial-nav-inner">
+                <span class="blog-editorial-nav-label">En esta edición</span>
+                <div class="blog-editorial-chip-row">
+                    <a href="#articulos" class="blog-editorial-chip">Automatización</a>
+                    <a href="#articulos" class="blog-editorial-chip">IA aplicada</a>
+                    <a href="#articulos" class="blog-editorial-chip">Operaciones</a>
+                    <a href="#articulos" class="blog-editorial-chip">Estrategia</a>
+                </div>
+            </div>
+        </nav>
+
+        <div class="blog-content-wrapper">
+            <section id="articulos" class="blog-magazine" aria-labelledby="articulos-recientes">
+                <div class="blog-magazine-header">
+                    <p class="blog-magazine-kicker">Publicaciones</p>
+                    <h2 id="articulos-recientes" class="blog-magazine-title">Artículos <span class="blog-section-accent-green">recientes</span></h2>
+                </div>
+                <div class="flex flex-wrap justify-center gap-8">
+                    <!-- BLOG_POSTS_START -->
+                        <article class="plantilla-card article-card w-full md:w-[calc(50%-1rem)] lg:w-[calc(33.333%-1.33rem)] max-w-sm mx-auto">
+                            <h3 class="text-xl font-semibold text-white mb-2">Cómo elegir tu primer proceso para automatizar</h3>
+                            <p class="text-gray-400 text-sm mb-4 flex-grow">Una guía breve para probar una automatización en una tarea repetitiva y medir el resultado.</p>
+                            <div class="article-card-footer text-xs text-gray-500">
+                                <a href="./guia-de-automatizacion/" class="plantilla-button plantilla-button-small text-xs px-3 py-1">Leer más</a>
+                            </div>
+                        </article>
+<!-- BLOG_POSTS_END -->
+                </div>
+            </section>
+        </div>
+    </main>
+    <div id="footer-container"></div>
+    <div id="contact-modal" class="fixed inset-0 flex items-center justify-center z-50 p-4 hidden opacity-0 transition-opacity duration-300" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="contact-modal-title">
+        <div class="glass p-8 rounded-[2rem] w-full max-w-lg relative -translate-y-4 opacity-0 transition-all duration-300">
+            <button id="close-modal" class="absolute top-4 right-4 text-gray-400 hover:text-white text-2xl leading-none" type="button" aria-label="Cerrar modal">&times;</button>
+            <h2 id="contact-modal-title" class="text-3xl font-bold text-center mb-6">Agenda una consulta</h2>
+            <p class="text-gray-400 text-center mb-8">Escríbenos para conversar sobre tu proyecto.</p>
+            <a class="plantilla-button plantilla-button-primary" href="mailto:contacto@example.com">Escribir por correo</a>
+        </div>
+    </div>
+<script src="../js/script.js"></script>
+
+
+</body>
+</html>
